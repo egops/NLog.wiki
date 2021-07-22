@@ -1,32 +1,31 @@
-Welcome to the NLog wiki!
-## [Home](/NLog/NLog/wiki)
+## [主页](/NLog/NLog/wiki)
 
-* Getting started
+* 开始
   * [.NET Framework](Tutorial)
-  * [ASP.NET Core 2](https://github.com/NLog/NLog/wiki/Getting-started-with-ASP.NET-Core-2)
-  * [ASP.NET Core 3](https://github.com/NLog/NLog/wiki/Getting-started-with-ASP.NET-Core-3)
-  * [ASP.NET Core 5](https://github.com/NLog/NLog/wiki/Getting-started-with-ASP.NET-Core-5)
-  * [.NET Core Console](https://github.com/NLog/NLog/wiki/Getting-started-with-.NET-Core-2---Console-application)
-* [How to use structured logging](How-to-use-structured-logging)
-* [Troubleshooting](Logging-troubleshooting)
-  * [Internal log](Internal-logging)
-* [FAQ](faq)
+  * [ASP.NET Core 2](Getting-started-with-ASP_NET-Core-2)
+  * [ASP.NET Core 3](Getting-started-with-ASP_NET-Core-3)
+  * [ASP.NET Core 5](Getting-started-with-ASP_NET-Core-5)
+  * [.NET Core Console](Getting-started-with-NET-Core-2---Console-application)
+* [结构化日志](How-to-use-structured-logging)
+* [常见问题](Logging-troubleshooting)
+  * [内部日志](Internal-logging)
+* [常见问题2](faq)
 
-## Configuration
+## 配置
 
-* [All targets, layouts and layout renderers](https://nlog-project.org/config/) <br> Popular:
+* [所有 targets, layouts 和 layout renderers](https://nlog-project.org/config/) <br> 常用:
   * [[File-target]]
   * [[ColoredConsole-target]]
   * [[Database-target]]
   * [[Mail-target]]
-* [Using NLog with NLog.config](Configuration-file)
-* [Using NLog with appsettings.json](https://github.com/NLog/NLog.Extensions.Logging/wiki/NLog-configuration-with-appsettings.json)
+* [使用 NLog.config](Configuration-file)
+* [使用 appsettings.json](https://github.com/NLog/NLog.Extensions.Logging/wiki/NLog-configuration-with-appsettings.json)
 
-## Programmatic Configuration
-* [Configure from code](https://github.com/NLog/NLog/wiki/Configure-from-code)
-* [Sandcastle documentation](https://nlog-project.org/documentation/)
+## 可编程配置
+* [从代码配置](Configure-from-code)
+* [Sandcastle 文档](https://nlog-project.org/documentation/)
 
-## Advanced
+## 进阶
 * [Add LogEvent Context details](Context)
 * [Advanced Configuration file options](Configuration-file)
 * [Filtering log messages](Filtering-log-messages)
@@ -34,13 +33,13 @@ Welcome to the NLog wiki!
 * [Using Time Sources](Time-Source)
 * [Installing targets](Installing-targets)
 * [Visual Studio support](Visual-Studio-support)
-* [Who is using NLog](Who-Is-Using-NLog) 
-* [Advanced Examples](Examples)
+* [都有谁在用 NLog](Who-Is-Using-NLog) 
+* [进阶例程](Examples)
 
-## Extending NLog
-* [Write custom extensions](Extending-NLog)
-* [How to write a custom target](How-to-write-a-custom-target)
-* [How to write a custom layout renderer](How-to-write-a-custom-layout-renderer)
-* [Writing custom conditions](When-Filter#extensibility)
+## 扩展 NLog
+* [自定义扩展](Extending-NLog)
+* [自定义 target](How-to-write-a-custom-target)
+* [自定义 layout renderer](How-to-write-a-custom-layout-renderer)
+* [自定义 conditions](When-Filter#extensibility)
 * [[Properties constraints for custom extensions]]
-* [Register your custom component](Register-your-custom-component)
+* [注册自定义组件](Register-your-custom-component)
